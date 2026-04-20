@@ -1,0 +1,71 @@
+body{
+  font-family: Arial,sans-serif;
+  margin:0;
+  padding:0;
+  text-align: center;
+  background-color: #f3f3f3;color:#333;
+}
+header{
+  background-color:linear-gradient(90deg, #1e3c72#1e3865);color:blue;
+  padding: 30px;
+  font-size: 1.5;
+}
+img{
+  width: 300px;
+  height: 300px;
+  border-radius: 400px;
+}
+nav ul{
+  list-style: none;
+  padding:0;
+  margin:0;
+  display: flex;
+  justify-content: center;
+  background: #eee;
+}
+nav ul li{
+  padding:5px;
+  margin:5px;
+}
+nav ul li a{
+  color: rgb(19,16 16);
+  text-decoration:none;
+  font-weight: bold;
+  transition: color 0.3px;
+}
+nav ul li a:haver{
+  color: #ffdd22;
+}
+section{
+  padding: 20px;
+  max-width: 80x;
+  margin: auto;
+}
+.projects{
+  border: 2px solid blue;
+  padding: 10px;
+  margin: 20px;
+  background: #fff;
+  box-shadow: 0 4px 6px rgb(0,0,0.1);
+  border-radius: 10px;
+  transition:transform 0.2s;
+}
+.projects:hover{
+    transform: scale(1.08);
+  }
+#skills ul{
+  list-style-type: none;
+  padding: 0;
+}
+#skills ul li{
+  background: #fff;
+  padding: 20px;
+  margin: 10px;
+  border: 5px;box-shadow: 0 4px 6px rgb(0, 0, 0,0.1);
+}
+footer{
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
